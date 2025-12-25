@@ -1,4 +1,4 @@
-package org.anas.chat_bot.config;
+package org.nabil.chat_bot.config;
 
 import org.springframework.ai.chat.memory.ChatMemory;
 import org.springframework.ai.chat.memory.MessageWindowChatMemory;

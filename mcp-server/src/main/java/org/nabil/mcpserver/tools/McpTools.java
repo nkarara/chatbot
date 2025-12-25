@@ -1,4 +1,4 @@
-package org.anas.mcpserver.tools;
+package org.nabil.mcpserver.tools;
 
 import org.springaicommunity.mcp.annotation.McpArg;
 import org.springaicommunity.mcp.annotation.McpTool;
@@ -17,9 +17,9 @@ public class McpTools {
     @McpTool(name="getAllEmployees", description = "Get all the employees")
     public List<Employee> getAllEmployees() {
         return List.of(
-                new Employee("Anas", 14000, 1),
-                new Employee("Anas2", 15000, 2),
-                new Employee("Anas3", 16000, 3)
+                new Employee("Nabil", 15000, 1),
+                new Employee("Nabil2", 16000, 2),
+                new Employee("Nabil3", 17000, 3)
         );
     }
 

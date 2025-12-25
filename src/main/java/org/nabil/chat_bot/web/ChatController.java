@@ -1,6 +1,6 @@
-package org.anas.chat_bot.web;
+package org.nabil.chat_bot.web;
 
-import org.anas.chat_bot.agents.AiAgent;
+import org.nabil.chat_bot.agents.AiAgent;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.http.MediaType;
 import org.springframework.web.bind.annotation.GetMapping;
